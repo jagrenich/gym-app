@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gym logbook</title>
+<title>Gym</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Gym logbook">
+<meta name="apple-mobile-web-app-title" content="Gym">
 <meta name="theme-color" content="#15181d">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -406,7 +406,7 @@ document.addEventListener('change',ev=>{
   const t=ev.target;
   if(t.id==='file'){const f=t.files[0];if(!f)return;
     f.text().then(x=>{const d=JSON.parse(x);if(d?.app!=='gym-logbook')throw 0;pending=clean(d);msg=''})
-      .catch(()=>{pending=null;msg='That file isn’t a Gym logbook backup.'}).finally(()=>{t.blur();render()});return}
+      .catch(()=>{pending=null;msg='That file isn’t a Gym backup.'}).finally(()=>{t.blur();render()});return}
   if(t.id==='pick'){trainDay=+t.value;t.blur();render()}
   else if(t.id==='ex'){progEx=t.value;t.blur();render()}
   else if(t.dataset.plan){

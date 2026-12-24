@@ -1,6 +1,6 @@
 {
- "name": "Gym logbook",
- "short_name": "Gym logbook",
+ "name": "Gym",
+ "short_name": "Gym",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
